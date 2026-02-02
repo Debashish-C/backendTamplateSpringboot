@@ -1,0 +1,6 @@
+server:
+  port: 5174
+
+spring:
+  application:
+    name: enterprise-backend
