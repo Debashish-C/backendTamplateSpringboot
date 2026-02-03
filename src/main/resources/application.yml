@@ -1,6 +1,22 @@
 server:
-  port: 5174
+  port: 8080
 
 spring:
   application:
     name: enterprise-backend
+  datasource:
+    url: jdbc:postgresql://localhost:5432/enterprise_db
+    username: postgres
+    password: postgres
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    open-in-view: false
+  logging:
+    level:
+      root: INFO
+      com.debashishsahu.backendTamplateSpringboot: DEBUG
+
+
